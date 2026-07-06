@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Land Allocation</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Land Allocation for Urban Planning</h1>
+    <form action="/predict" method="post">
+      <input type="number" name="Area" placeholder="Area (sq.m)" required>
+      <input type="number" name="Population_Density" placeholder="Population Density" required>
+      <input type="number" name="Distance_to_CityCenter" placeholder="Distance to City Center (km)" required>
+      <input type="number" name="Soil_Quality" placeholder="Soil Quality (1–10)" required>
+      <input type="number" name="Water_Availability" placeholder="Water Availability (1–10)" required>
+      <input type="number" name="Green_Cover" placeholder="Green Cover (%)" required>
+      <input type="number" name="Pollution_Index" placeholder="Pollution Index" required>
+      <input type="number" name="Transport_Access" placeholder="Transport Access (1–10)" required>
+      <input type="number" name="Education_Centers" placeholder="Education Centers Nearby" required>
+      <input type="number" name="Health_Facilities" placeholder="Health Facilities Nearby" required>
+      <input type="number" name="Crime_Rate" placeholder="Crime Rate" required>
+      <input type="number" name="Land_Value" placeholder="Land Value (₹/m²)" required>
+      <input type="number" name="Electricity_Access" placeholder="Electricity Access (0 or 1)" required>
+      <input type="number" name="Road_Connectivity" placeholder="Road Connectivity (1–10)" required>
+      <button type="submit">Predict</button>
+    </form>
+  </div>
+</body>
+</html>
